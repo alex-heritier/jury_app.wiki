@@ -1,0 +1,1 @@
+![](http://www.aheritier.com/jury/resources/plan.jpg)
