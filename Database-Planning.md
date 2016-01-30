@@ -1,0 +1,1 @@
+![](http://www.aheritier.com/jury/resources/db_plan.jpg)
